@@ -362,6 +362,14 @@ export const certificates: CertificateItem[] = [
     image: "/certificates/user_experience-infosys.jpg",
     badge: "Course Completion",
     date: "2025"
+  },
+  {
+    id: "cert-infosys-typescript",
+    title: "TypeScript Certification",
+    issuer: "Infosys",
+    image: "/certificates/typescript-infosys.jpg",
+    badge: "Course Completion",
+    date: "2025"
   }
 ];
 
