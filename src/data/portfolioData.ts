@@ -370,6 +370,14 @@ export const certificates: CertificateItem[] = [
     image: "/certificates/typescript-infosys.jpg",
     badge: "Course Completion",
     date: "2025"
+  },
+  {
+    id: "cert-infosys-bootstrap",
+    title: "Bootstrap Certification",
+    issuer: "Infosys",
+    image: "/certificates/bootstrap-infosys.jpg",
+    badge: "Course Completion",
+    date: "2025"
   }
 ];
 
