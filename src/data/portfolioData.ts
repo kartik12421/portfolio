@@ -378,6 +378,14 @@ export const certificates: CertificateItem[] = [
     image: "/certificates/bootstrap-infosys.jpg",
     badge: "Course Completion",
     date: "2025"
+  },
+  {
+    id: "cert-infosys-responsive-bootstrap4",
+    title: "Creating Responsive Websites Using Bootstrap 4",
+    issuer: "Infosys",
+    image: "/certificates/creating_responsive_websites_using_bootstrap_4.jpg",
+    badge: "Course Completion",
+    date: "2025"
   }
 ];
 
