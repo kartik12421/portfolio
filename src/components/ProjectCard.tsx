@@ -82,7 +82,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
           </p>
 
           {/* Actions */}
-          <div className="mt-6 flex items-center justify-between border-t border-line pt-4">
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
             <button
               onClick={() => setIsModalOpen(true)}
               className="group/btn inline-flex items-center gap-1 text-[13px] text-muted transition-colors hover:text-accent"
@@ -91,15 +91,26 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
               <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" strokeWidth={2} />
             </button>
 
-            <a
-              href={project.liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-[13px] font-medium text-accent underline-offset-4 transition-colors hover:underline"
-            >
-              Live
-              <ExternalLink className="h-3 w-3" strokeWidth={2} />
-            </a>
+            <div className="flex items-center gap-4">
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-[13px] font-medium text-muted underline-offset-4 transition-colors hover:text-ink hover:underline"
+              >
+                <GithubIcon className="h-3.5 w-3.5" />
+                GitHub
+              </a>
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-[13px] font-medium text-accent underline-offset-4 transition-colors hover:underline"
+              >
+                Live
+                <ExternalLink className="h-3 w-3" strokeWidth={2} />
+              </a>
+            </div>
           </div>
         </div>
       </motion.article>

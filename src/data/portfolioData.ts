@@ -145,6 +145,38 @@ export const projects: Project[] = [
       "User authentication and session management via Passport.js",
       "Centralized error handling and flash feedback messaging"
     ]
+  },
+  {
+    id: "nova-mart",
+    title: "NovaMart",
+    tagline: "Full-stack e-commerce platform",
+    description: "Production-shaped e-commerce platform with catalog and persistent cart, hosted checkout via Polar, order lifecycle with per-order support chat and video calls, an admin console for catalog management, and full-stack error monitoring with Sentry.",
+    category: ["all", "full-stack", "web-apps"],
+    techStack: [
+      "React 19",
+      "Vite",
+      "Express 5",
+      "TypeScript",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Clerk",
+      "Polar",
+      "Stream",
+      "ImageKit",
+      "Sentry",
+      "Docker"
+    ],
+    githubUrl: "https://github.com/kartik12421/NovaMart",
+    liveUrl: "https://novamart-ov66.onrender.com",
+    featured: true,
+    badge: "Full-Stack E-Commerce",
+    highlights: [
+      "Hosted Polar checkout with webhook and row-locked idempotent order fulfillment",
+      "Per-order Stream support chat and 1-on-1 video calls for paid orders",
+      "Admin product CRUD with signed ImageKit browser uploads and delete protection",
+      "Clerk auth with webhook-synced roles and route-level admin gating",
+      "Sentry errors, tracing, profiling and session replay across frontend and backend"
+    ]
   }
 ];
 
@@ -168,6 +200,7 @@ export const skillCategories: SkillCategory[] = [
     iconName: "Layout",
     skills: [
       { name: "React.js", category: "Frontend", isPrimary: true, color: "#61DAFB", imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+      { name: "AngularJS", category: "Frontend", isPrimary: true, color: "#DD0031", imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" },
       { name: "Tailwind CSS", category: "Frontend", isPrimary: true, color: "#06B6D4", imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" },
       { name: "Redux Toolkit", category: "Frontend", isPrimary: true, color: "#764ABC", imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" }
     ]
@@ -392,6 +425,14 @@ export const certificates: CertificateItem[] = [
     title: "Angular Certification",
     issuer: "Infosys",
     image: "/certificates/angular-infosys.jpg",
+    badge: "Course Completion",
+    date: "2026"
+  },
+  {
+    id: "cert-infosys-angular-web-dev",
+    title: "Angular Web Development",
+    issuer: "Infosys",
+    image: "/certificates/angular_web_development-infosys.jpg",
     badge: "Course Completion",
     date: "2026"
   }
