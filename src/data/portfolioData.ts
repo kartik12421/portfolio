@@ -329,7 +329,7 @@ export const certificates: CertificateItem[] = [
     issuer: "Infosys",
     image: "/certificates/html-infosys.jpg",
     badge: "Course Completion",
-    date: "2025"
+    date: "2026"
   },
   {
     id: "cert-infosys-css",
@@ -337,7 +337,7 @@ export const certificates: CertificateItem[] = [
     issuer: "Infosys",
     image: "/certificates/css-infosys.jpg",
     badge: "Course Completion",
-    date: "2025"
+    date: "2026"
   },
   {
     id: "cert-infosys-website-creation",
@@ -345,7 +345,7 @@ export const certificates: CertificateItem[] = [
     issuer: "Infosys",
     image: "/certificates/website_creation-infosys.jpg",
     badge: "Course Completion",
-    date: "2025"
+    date: "2026"
   },
   {
     id: "cert-infosys-js",
@@ -353,7 +353,7 @@ export const certificates: CertificateItem[] = [
     issuer: "Infosys",
     image: "/certificates/js-infosys.jpg",
     badge: "Course Completion",
-    date: "2025"
+    date: "2026"
   },
   {
     id: "cert-infosys-ux",
@@ -361,7 +361,7 @@ export const certificates: CertificateItem[] = [
     issuer: "Infosys",
     image: "/certificates/user_experience-infosys.jpg",
     badge: "Course Completion",
-    date: "2025"
+    date: "2026"
   },
   {
     id: "cert-infosys-typescript",
@@ -369,7 +369,7 @@ export const certificates: CertificateItem[] = [
     issuer: "Infosys",
     image: "/certificates/typescript-infosys.jpg",
     badge: "Course Completion",
-    date: "2025"
+    date: "2026"
   },
   {
     id: "cert-infosys-bootstrap",
@@ -377,7 +377,7 @@ export const certificates: CertificateItem[] = [
     issuer: "Infosys",
     image: "/certificates/bootstrap-infosys.jpg",
     badge: "Course Completion",
-    date: "2025"
+    date: "2026"
   },
   {
     id: "cert-infosys-responsive-bootstrap4",
@@ -385,7 +385,15 @@ export const certificates: CertificateItem[] = [
     issuer: "Infosys",
     image: "/certificates/creating_responsive_websites_using_bootstrap_4.jpg",
     badge: "Course Completion",
-    date: "2025"
+    date: "2026"
+  },
+  {
+    id: "cert-infosys-angular",
+    title: "Angular Certification",
+    issuer: "Infosys",
+    image: "/certificates/angular-infosys.jpg",
+    badge: "Course Completion",
+    date: "2026"
   }
 ];
 
