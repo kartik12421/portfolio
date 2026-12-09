@@ -13,7 +13,8 @@ export const personalInfo = {
   headline: "Full-Stack Developer Building Scalable Web & AI Products",
   subheadline: "I build production-ready MERN applications, REST APIs, and AI-powered SaaS platforms with clean architecture and strong user experiences.",
   profileImage: "/kartik.png",
-  cvFileName: "Kartik_Joshi_CV.pdf",
+  // Must match the actual file in /public — the download link is built from this.
+  cvFileName: "Kartik_Joshi.pdf",
   aboutHeading: "Transforming ideas into scalable digital products",
   aboutIntro: "Hello, I’m Kartik Joshi, a BCA student at COER University, Roorkee. I specialize in full-stack development, REST API design, and AI-integrated applications.",
   stats: [

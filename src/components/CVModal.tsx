@@ -59,8 +59,8 @@ export const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
                 </button>
 
                 <a
-                  href="/Kartik_Joshi_CV.pdf"
-                  download="Kartik_Joshi_CV.pdf"
+                  href={`/${personalInfo.cvFileName}`}
+                  download={personalInfo.cvFileName}
                   className="inline-flex items-center gap-1.5 rounded-md bg-accent px-3 py-1.5 text-[13px] font-medium text-accent-on transition-colors hover:bg-accent-strong"
                 >
                   <FileDown className="h-3.5 w-3.5" strokeWidth={2} />
