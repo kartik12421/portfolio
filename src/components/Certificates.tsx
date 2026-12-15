@@ -15,7 +15,7 @@ export const Certificates: React.FC = () => {
           index="05"
           badge="Certificates"
           title="Certifications"
-          subtitle="Coursework and credentials from Microsoft, HP, Udemy and university competitions."
+          subtitle="Coursework and credentials from Microsoft, Infosys, HP, Udemy and university competitions."
         />
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

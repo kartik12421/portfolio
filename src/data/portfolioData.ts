@@ -436,6 +436,14 @@ export const certificates: CertificateItem[] = [
     image: "/certificates/angular_web_development-infosys.jpg",
     badge: "Course Completion",
     date: "2026"
+  },
+  {
+    id: "cert-infosys-agile-scrum",
+    title: "Agile Scrum in Practice",
+    issuer: "Infosys",
+    image: "/certificates/agile.jpg",
+    badge: "Course Completion",
+    date: "2026"
   }
 ];
 
