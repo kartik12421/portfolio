@@ -78,7 +78,7 @@ export const projects: Project[] = [
       "GitHub Actions"
     ],
     githubUrl: "https://github.com/kartik12421/SyntraAI",
-    liveUrl: "https://d2plf92847v20i.cloudfront.net/",
+    liveUrl: "https://syntra-ai-2.vercel.app",
     featured: true,
     badge: "Flagship AI Platform",
     highlights: [
